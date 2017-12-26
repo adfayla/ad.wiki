@@ -1,0 +1,1 @@
+apapun yang akan anda bagikan itu akan sangat membatu utnuk [sesama](http://jika.com)
